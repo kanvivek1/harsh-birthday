@@ -1,0 +1,80 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Happy Birthday Harsh 🎂</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--m:#4a0d24;--g:#e7c46a;--i:#fff6e3;--p:#d6336c;--t:#0f6f70}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{background:radial-gradient(circle at 50% 0,#7a1c40,var(--m) 40%,#2a0615);color:var(--i);font:500 1.2rem 'Cormorant Garamond',serif;text-align:center;overflow-x:hidden}
+h1,h2{font-family:'Great Vibes',cursive;font-weight:400;color:var(--g);text-shadow:0 0 18px #e7c46a77;line-height:1.2}
+h1{font-size:clamp(3.2rem,15vw,7rem)}h2{font-size:3rem;margin-bottom:20px}
+section{padding:60px 18px;max-width:640px;margin:auto}
+canvas{position:fixed;inset:0;pointer-events:none;z-index:30}
+#bar{position:fixed;top:0;left:0;height:4px;background:linear-gradient(90deg,var(--p),var(--g));z-index:40}
+#gate{position:fixed;inset:0;z-index:20;display:grid;place-items:center;perspective:1200px;cursor:pointer}
+.door{position:absolute;top:0;bottom:0;width:50%;background:repeating-radial-gradient(circle at 50% 50%,#0000 0 22px,#e7c46a22 23px 25px),#5d1130;border:6px double var(--g);transition:transform 1.8s cubic-bezier(.7,0,.2,1)}
+.l{left:0;transform-origin:left}.r{right:0;transform-origin:right}
+.card{position:relative;background:var(--m);border:8px double var(--g);border-radius:200px 200px 16px 16px;padding:60px 20px 30px;width:86%;max-width:420px;box-shadow:0 0 50px #000;transition:.7s}
+.card h1{font-size:3.4rem}
+.open .l{transform:rotateY(-105deg)}.open .r{transform:rotateY(105deg)}.open .card{opacity:0;transform:scale(1.4)}.open{pointer-events:none}
+.btn{display:inline-block;margin-top:18px;padding:12px 26px;border:0;border-radius:40px;background:linear-gradient(100deg,var(--g),#fff0b8,var(--g));color:var(--m);font:700 1.15rem 'Cormorant Garamond',serif;animation:beat 1.4s infinite}
+@keyframes beat{50%{transform:scale(1.08)}}
+#toran{display:flex;justify-content:space-around}#toran span{font-size:1.6rem;transform-origin:top;animation:sway 2.4s ease-in-out infinite alternate}
+@keyframes sway{from{transform:rotate(-9deg)}to{transform:rotate(9deg)}}
+.rv{opacity:0;transform:translateY(60px) rotate(var(--a,0deg)) scale(.85);transition:1s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:rotate(var(--r,0deg))}
+figure{background:var(--i);color:var(--m);padding:10px 10px 14px;margin:0 0 44px;border:3px solid var(--g);border-radius:6px;box-shadow:0 14px 34px #0008;font:400 1.8rem 'Great Vibes',cursive}
+figure img,figure video{width:100%;display:block;margin-bottom:8px}
+.arch img{border-radius:180px 180px 4px 4px}
+details{margin:12px 0;border:2px solid var(--g);border-radius:12px;overflow:hidden;background:#ffffff0d}
+summary{padding:16px;cursor:pointer;list-style:none;background:linear-gradient(90deg,var(--t),#7a1c40);font-weight:700}
+details p{padding:18px;animation:un .6s}@keyframes un{from{opacity:0;transform:translateY(-15px)}}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.flip{height:150px;border:0;background:none;color:inherit;font:inherit;perspective:700px;cursor:pointer}
+.flip div{position:relative;height:100%;transform-style:preserve-3d;transition:.8s}.flip.on div{transform:rotateY(180deg)}
+.flip span{position:absolute;inset:0;display:grid;place-items:center;padding:10px;border:3px double var(--g);border-radius:14px;backface-visibility:hidden;background:var(--p)}
+.flip span+span{transform:rotateY(180deg);background:var(--i);color:var(--m);font-weight:700}
+.star{background:none;border:0;font-size:1.7rem;cursor:pointer;display:block;margin:0 8% 20px auto;animation:beat 2s infinite}
+.star:nth-of-type(even){margin:0 auto 20px 8%}
+#cake{font-size:7rem;cursor:pointer}#flames{font-size:2rem;letter-spacing:14px;min-height:2.6rem}
+#toast{position:fixed;bottom:20px;left:5%;right:5%;background:var(--i);color:var(--m);padding:14px;border:3px solid var(--g);border-radius:14px;z-index:35;transform:translateY(200%);transition:.5s;font-weight:700}#toast.in{transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body>
+<div id="bar"></div><canvas id="c"></canvas>
+<div id="gate"><div class="door l"></div><div class="door r"></div><div class="card"><p>9 December</p><h1>Happy Birthday Harsh</h1><p>A royal invitation to your own celebration 💌</p><button class="btn">Tap to open</button></div></div>
+<div id="toran"></div>
+<section><p>✨🎉✨</p><h1>Happy Birthday<br>Harsh</h1><p>Today the whole page is yours. Scroll slowly, and hunt for 5 hidden ⭐ wishes.</p></section>
+<section id="memories"><h2>Our memory album</h2></section>
+<section id="films"><h2>Full-on funny moments</h2></section>
+<section><h2>Open the wish bars</h2>
+<details class="rv"><summary>🎀 For your happiness</summary><p>May you laugh so much this year that your cheeks complain.</p></details>
+<details class="rv"><summary>🚀 For your dreams</summary><p>May every exam, project and big plan go your way. You've got this.</p></details>
+<details class="rv"><summary>🤝 For our friendship</summary><p>Thank you for being my best friend. Many more trips, selfies and silly days to come.</p></details>
+<details class="rv"><summary>🍕 The serious one</summary><p>Party kab de raha hai, Harsh? 😄</p></details></section>
+<section><h2>Flip for surprises</h2><div class="grid" id="flips"></div></section>
+<section><h2>Make a wish</h2><div id="flames">🔥🔥🔥🔥🔥</div><div id="cake">🎂</div><p id="msg">Close your eyes, wish, then tap the cake.</p></section>
+<section><h1>Stay awesome, Harsh</h1><p>With lots of love, your best friend ❤️</p><button class="btn" id="again">More fireworks 🎆</button></section>
+<div id="toast"></div>
+<script>
+const $=s=>document.querySelector(s),R=Math.random;
+const caps=["The blue coat squad","Staircase gang","Smiles and flowers","Up on the hill","Terna ka Shahrukh Khan 🤭","Squeeze in, selfie time","Festive and fabulous","Study break (what study?)","Backbench memories","Food, friends, full fun"];
+caps.forEach((t,i)=>{$('#memories').insertAdjacentHTML('beforeend',`<figure class="rv ${i%3==1?'arch':''}" style="--a:${i%2?12:-12}deg;--r:${i%2?2:-2}deg"><img src="p${i+1}.jpg" loading="lazy" alt="${t}">${t}</figure>`);
+if(i%2)$('#memories').insertAdjacentHTML('beforeend','<button class="star" aria-label="Hidden wish">⭐</button>')});
+[1,2].forEach(n=>$('#films').insertAdjacentHTML('beforeend',`<figure class="rv"><video src="v${n}.mp4" poster="v${n}.jpg" controls playsinline preload="metadata"></video>${n==1?'Press play 😂':'Blink and you miss it'}</figure>`));
+['Unlimited cake today 🍰','You are officially the star 🌟','One free hug coupon 🤗','Good luck for 365 days 🍀'].forEach((t,i)=>$('#flips').insertAdjacentHTML('beforeend',`<button class="flip rv"><div><span>🎁 Gift ${i+1}</span><span>${t}</span></div></button>`));
+document.querySelectorAll('.flip').forEach(b=>b.onclick=()=>{b.classList.toggle('on');boom(innerWidth/2,innerHeight/2,40)});
+for(let i=0;i<14;i++)$('#toran').insertAdjacentHTML('beforeend',`<span style="animation-delay:-${i*.3}s">${i%2?'🌼':'🏵️'}</span>`);
+const io=new IntersectionObserver(a=>a.forEach(e=>e.isIntersecting&&e.target.classList.add('in')),{threshold:.12});document.querySelectorAll('.rv').forEach(e=>io.observe(e));
+const wishes=['Stay healthy always 💪','Success follows you 🏆','Keep that smile 😁','Travel far and wide 🌍','Best year ever loading… 🥳'];let found=0,tm;
+document.querySelectorAll('.star').forEach((s,i)=>s.onclick=()=>{s.style.visibility='hidden';$('#toast').textContent=`${wishes[i]} (${++found}/5 found)`;$('#toast').classList.add('in');clearTimeout(tm);tm=setTimeout(()=>$('#toast').classList.remove('in'),2800);boom(innerWidth/2,innerHeight*.7,60)});
+const c=$('#c'),x=c.getContext('2d');let P=[];const size=()=>{c.width=innerWidth;c.height=innerHeight};size();onresize=size;
+const col=['#e7c46a','#ff5d8f','#4fd1c5','#fff6e3','#ff9f1c'];
+function boom(a,b,n){for(let i=0;i<n;i++){let q=R()*6.28,v=R()*7;P.push({x:a,y:b,u:Math.cos(q)*v,v:Math.sin(q)*v-3,l:90,c:col[i%5]})}}
+(function draw(){x.clearRect(0,0,c.width,c.height);if(R()<.08)P.push({x:R()*c.width,y:-10,u:R()-.5,v:1,l:400,c:col[~~(R()*5)],s:1});
+P=P.filter(p=>--p.l>0&&p.y<c.height+20);P.forEach(p=>{p.x+=p.u;p.y+=p.v;if(!p.s){p.v+=.1;p.u*=.98}x.globalAlpha=Math.min(1,p.l/40);x.fillStyle=p.c;x.beginPath();x.ellipse(p.x,p.y,5,3,p.l/12,0,6.28);x.fill()});requestAnimationFrame(draw)})();
+const show=()=>{for(let i=0;i<6;i++)setTimeout(()=>boom(R()*innerWidth,R()*innerHeight*.6,80),i*300)};
+function tune(){const a=new(window.AudioContext||window.webkitAudioContext)();let t=a.currentTime+.1;
+[[392,.75],[392,.25],[440,1],[392,1],[523,1],[494,2],[392,.75],[392,.25],[440,1],[392,1],[587,1],[523,2],[392,.75],[392,.25],[784,1],[659,1],[523,1],[494,1],[440,2],[698,.75],[698,.25],[659,1],[523,1],[587,1],[523,2]].forEach(([f,d])=>{const o=a.createOscillator(),g=a.createGain();o.type='triangle';o.frequency.value=f;g.gain.setValueAtTime(.2,t);g.gain.exponentialRampToValueAtTime(.001,t+d*.45);o.connect(g).connect(a.destination);o.start(t);o.stop(t+d*.45);t+=d*.45})}
+$('#gate').onclick=()=>{$('#gate').classList.add('open');show();tune();setTimeout(()=>$('#gate').remove(),2000)};
+$('#cake').onclick=()=>{$('#flames').textContent='💨';$('#msg').textContent='Wish sent! Happy Birthday Harsh 🎉';show();tune()};
+$('#again').onclick=show;
+onscroll=()=>$('#bar').style.width=scrollY/(document.body.scrollHeight-innerHeight)*100+'%';
+</script></body></html>
